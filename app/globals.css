@@ -797,7 +797,9 @@ img[src*='/vino-imeneo.webp'] { object-position: 54% 50%; }
   .nomi button[aria-current]::before { background: var(--vino); border-color: var(--vino); }
   .nomi { gap: 0; }
   .legame { display: inline-block; padding-block: 10px 8px; }
-  .piede a { display: inline-block; padding-block: 5px; }
+  /* piu' spazio da toccare, senza cambiare la forma di voci con icona e tondi social */
+  .piede .colonne > div > a:not(.voce) { display: block; padding-block: 5px; }
+  .piede a.voce { padding-block: 5px; }
   .legale a { padding-block: 10px; }
   .testata .bottone.piccolo, .numeri dd, .campo > span, .linguette button { font-size: 11px; }
   .tappe button { font-size: 10.5px; letter-spacing: 0.05em; }
@@ -869,3 +871,6 @@ img[src*='/vino-imeneo.webp'] { object-position: 54% 50%; }
 @media (max-width: 1100px) and (orientation: portrait) and (min-aspect-ratio: 9 / 16) {
   .con-video .foto picture img, .con-video .foto video { object-position: 50% 100%; }
 }
+
+/* telefono: indirizzo e recapiti a tutta larghezza, l'email non si spezza */
+@media (max-width: 600px) { .colonne > div:nth-child(-n+2) { grid-column: 1 / -1; } }
