@@ -1,0 +1,10 @@
+node_modules/
+.next/
+/out/
+/foto/
+.DS_Store
+next-env.d.ts
+*.sb-*
+materiali/tagli/
+.vercel
+.env*

@@ -1,0 +1,9 @@
+node_modules
+.next
+/out
+/foto
+/materiali
+/scripts
+/.claude
+*.sb-*
+.DS_Store
