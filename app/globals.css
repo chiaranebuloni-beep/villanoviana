@@ -872,5 +872,21 @@ img[src*='/vino-imeneo.webp'] { object-position: 54% 50%; }
   .con-video .foto picture img, .con-video .foto video { object-position: 50% 100%; }
 }
 
-/* telefono: indirizzo e recapiti a tutta larghezza, l'email non si spezza */
-@media (max-width: 600px) { .colonne > div:nth-child(-n+2) { grid-column: 1 / -1; } }
+/* telefono: pie' di pagina in un'unica colonna, centrato e compatto */
+@media (max-width: 600px) {
+  .piede { padding: 40px 24px 92px; text-align: center; }
+  .piede > img { width: 140px; margin: 0 auto 24px; }
+  .colonne { display: flex; flex-direction: column; gap: 0; padding-bottom: 0; }
+  .colonne > div { align-items: center; gap: 0; padding: 18px 0; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+  .colonne h2 { margin-bottom: 6px; }
+  .colonne .voce { justify-content: center; gap: 10px; }
+  .piede a.voce { padding-block: 4px; }
+  .colonne p.voce { text-align: left; padding-block: 4px; }
+  /* le pagine una accanto all'altra, non una sotto l'altra */
+  .colonne > div:nth-child(3) { flex-direction: row; flex-wrap: wrap; justify-content: center; column-gap: 22px; }
+  .colonne > div:nth-child(3) h2 { flex-basis: 100%; }
+  .piede .colonne > div:nth-child(3) > a { padding-block: 5px; }
+  .colonne .social { justify-content: center; margin-top: 4px; }
+  .legale { flex-direction: column; align-items: center; gap: 2px; margin-top: 14px; }
+  .legale a { margin: 0 9px; }
+}
