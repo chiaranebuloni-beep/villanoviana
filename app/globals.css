@@ -864,3 +864,8 @@ img[src*='/vino-imeneo.webp'] { object-position: 54% 50%; }
 .riquadro li b { font-weight: 600; letter-spacing: 0; font-size: 14.5px; }
 .scarica { margin-top: 34px; text-align: center; }
 @media (max-width: 980px) { .riquadri { grid-template-columns: minmax(0, 1fr); gap: 16px; max-width: 560px; margin-inline: auto; } .riquadro { padding: 24px 22px 6px; } .scarica { margin-top: 24px; } }
+
+/* tablet in verticale: schermo piu' largo del filmato, si mostra la parte bassa cosi' il logo sale */
+@media (max-width: 1100px) and (orientation: portrait) and (min-aspect-ratio: 9 / 16) {
+  .con-video .foto picture img, .con-video .foto video { object-position: 50% 100%; }
+}
